@@ -3,3 +3,5 @@
 /var/
 /vendor/
 .DS_Store
+composer.phar
+composer-setup.php
